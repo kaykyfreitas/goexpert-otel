@@ -1,0 +1,13 @@
+.git
+bin
+tmp
+.idea
+.vscode
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+README.md
+.env
